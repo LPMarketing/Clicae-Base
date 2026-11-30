@@ -87,6 +87,14 @@
     {
       "source": "/vazzstoree/:path*",
       "destination": "https://vazzstorebio-psi.vercel.app/:path*"
+    },
+    {
+      "source": "/tocaecatalogo",
+      "destination": "https://tocaenfc.vercel.app/"
+    },
+    {
+      "source": "/tocaecatalogo/:path*",
+      "destination": "https://tocaenfc.vercel.app/:path*"
     }
   ]
 }
