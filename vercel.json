@@ -103,6 +103,14 @@
     {
       "source": "/sevenlounge/:path*",
       "destination": "https://sevenlinktree000.vercel.app/:path*"
+    },
+    {
+      "source": "/malueleo",
+      "destination": "https://malu-fotos-amber.vercel.app/"
+    },
+    {
+      "source": "/malueleo/:path*",
+      "destination": "https://malu-fotos-amber.vercel.app/:path*"
     }
   ]
 }
