@@ -95,6 +95,14 @@
     {
       "source": "/tocaecatalogo/:path*",
       "destination": "https://tocaenfc.vercel.app/:path*"
+    },
+    {
+      "source": "/sevenlounge",
+      "destination": "https://sevenlinktree000.vercel.app/"
+    },
+    {
+      "source": "/sevenlounge/:path*",
+      "destination": "https://sevenlinktree000.vercel.app/:path*"
     }
   ]
 }
