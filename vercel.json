@@ -111,6 +111,22 @@
     {
       "source": "/malueleo/:path*",
       "destination": "https://malu-fotos-amber.vercel.app/:path*"
+    },
+    {
+      "source": "/lifestenis",
+      "destination": "https://lifetenisbio.vercel.app/"
+    },
+    {
+      "source": "/lifestenis/:path*",
+      "destination": "https://lifetenisbio.vercel.app/:path*"
+    },
+    {
+      "source": "/matilhabarbearia",
+      "destination": "https://matilhabarbearia.vercel.app/"
+    },
+    {
+      "source": "/matilhabarbearia/:path*",
+      "destination": "https://matilhabarbearia.vercel.app/:path*"
     }
   ]
 }
