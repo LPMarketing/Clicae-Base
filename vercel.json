@@ -127,6 +127,14 @@
     {
       "source": "/matilhabarbearia/:path*",
       "destination": "https://matilhabarbearia.vercel.app/:path*"
+    },
+    {
+      "source": "/barbeariaconceitopremium",
+      "destination": "https://barbeariaconteitopremiumbio-xi.vercel.app/"
+    },
+    {
+      "source": "/barbeariaconceitopremium/:path*",
+      "destination": "https://barbeariaconteitopremiumbio-xi.vercel.app/:path*"
     }
   ]
 }
