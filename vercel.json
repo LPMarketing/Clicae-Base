@@ -141,6 +141,10 @@
       "destination": "https://detona-dashboard.vercel.app/"
     },
     {
+      "source": "/detonadashboard/",
+      "destination": "https://detona-dashboard.vercel.app/"
+    },
+    {
       "source": "/detonadashboard/:path*",
       "destination": "https://detona-dashboard.vercel.app/:path*"
     }
