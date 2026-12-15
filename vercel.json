@@ -135,6 +135,14 @@
     {
       "source": "/barbeariaconceitopremium/:path*",
       "destination": "https://barbeariaconteitopremiumbio-xi.vercel.app/:path*"
+    },
+    {
+      "source": "/detonadashboard",
+      "destination": "https://detona-dashboard.vercel.app/"
+    },
+    {
+      "source": "/detonadashboard/:path*",
+      "destination": "https://detona-dashboard.vercel.app/:path*"
     }
   ]
 }
