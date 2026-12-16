@@ -171,6 +171,14 @@
     {
       "source": "/torresmodopatraobio/:path*",
       "destination": "https://torresmodopatraobio.vercel.app/:path*"
+    },
+    {
+      "source": "/detonainseticida/",
+      "destination": "https://detonainseticida.vercel.app/"
+    },
+    {
+      "source": "/detonainseticida/:path*",
+      "destination": "https://detonainseticida.vercel.app/:path*"
     }
   ]
 }
