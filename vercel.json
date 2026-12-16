@@ -147,6 +147,30 @@
     {
       "source": "/detonadashboard/:path*",
       "destination": "https://detona-dashboard.vercel.app/:path*"
+    },
+    {
+      "source": "/bolhakidsbio",
+      "destination": "https://bolha-kids-bio.vercel.app/"
+    },
+    {
+      "source": "/bolhakidsbio/",
+      "destination": "https://bolha-kids-bio.vercel.app/"
+    },
+    {
+      "source": "/bolhakidsbio/:path*",
+      "destination": "https://bolha-kids-bio.vercel.app/:path*"
+    },
+    {
+      "source": "/torresmodopatraobio",
+      "destination": "https://torresmodopatraobio.vercel.app/"
+    },
+    {
+      "source": "/torresmodopatraobio/",
+      "destination": "https://torresmodopatraobio.vercel.app/"
+    },
+    {
+      "source": "/torresmodopatraobio/:path*",
+      "destination": "https://torresmodopatraobio.vercel.app/:path*"
     }
   ]
 }
